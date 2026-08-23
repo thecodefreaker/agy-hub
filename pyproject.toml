@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agy-hub"
+version = "1.0.0"
+description = "Local session manager, full transcript viewer, and launcher for Google Antigravity CLI (agy)"
+readme = "README.md"
+authors = [{ name = "Hardik", email = "thecodefreaker@gmail.com" }]
+license = { text = "MIT" }
+keywords = ["antigravity", "agy", "ai-assistant", "session-manager", "cli", "transcript-viewer"]
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=2.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/thecodefreaker/agy-hub"
+
+[project.scripts]
+agy-hub = "agy_hub.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
